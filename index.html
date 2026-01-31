@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>كود خصم نايس ون</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Tajawal', sans-serif;
+            background: #f5f6fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 14px;
+            text-align: center;
+            width: 100%;
+            max-width: 360px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 24px;
+            color: #111;
+        }
+
+        p {
+            margin: 0 0 20px;
+            color: #555;
+            font-size: 15px;
+        }
+
+        .code {
+            font-size: 28px;
+            font-weight: 900;
+            background: #f1f2f6;
+            padding: 12px;
+            border-radius: 10px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        .copy {
+            background: #00c853;
+            color: #fff;
+        }
+
+        .go {
+            background: #000;
+            color: #fff;
+            text-decoration: none;
+            display: block;
+            line-height: 48px;
+            border-radius: 10px;
+            font-weight: 700;
+        }
+
+        .msg {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #00c853;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>كود خصم نايس ون</h1>
+    <p>استخدم الكود التالي عند الدفع</p>
+
+    <div class="code" id="coupon">YP316</div>
+
+    <button class="copy" onclick="copyCode()">نسخ الكود</button>
+
+    <a class="go" href="https://niceonesa.com" target="_blank">الذهاب إلى نايس ون</a>
+
+    <div class="msg" id="msg">✅ تم نسخ الكود</div>
+</div>
+
+<script>
+    function copyCode() {
+        const text = document.getElementById("coupon").innerText;
+        navigator.clipboard.writeText(text);
+
+        const msg = document.getElementById("msg");
+        msg.style.display = "block";
+
+        setTimeout(() => {
+            msg.style.display = "none";
+        }, 1500);
+    }
+</script>
+
+</body>
+</html>
